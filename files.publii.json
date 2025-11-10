@@ -1,0 +1,192 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "810a5664dd5eb6bb5929af6574c122c1"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/myr",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/myr/index.html",
+        "type": "file",
+        "md5": "f76de4777d9dfd5fdefbe8e8674b0147"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "5c53b8e918d75391ab1a523ff22a08ba"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "1cff0a281ef649dc84b2ef8cd61b6c74"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "790827a1162d10991d0f01c4b9099f7b"
+    },
+    {
+        "path": "learn-quran-recitation-a-complete-path-to-mastering-the-art-of-quranic-reading-with-excellence",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-quran-recitation-a-complete-path-to-mastering-the-art-of-quranic-reading-with-excellence/index.html",
+        "type": "file",
+        "md5": "9fd5bdb9e167a2ae6a13a06316df7213"
+    },
+    {
+        "path": "learn-quran-recitation-a-comprehensive-guide-to-mastering-the-words-of-allah-with-precision-and-heart",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-quran-recitation-a-comprehensive-guide-to-mastering-the-words-of-allah-with-precision-and-heart/index.html",
+        "type": "file",
+        "md5": "0f18ca0ca17dcadfa0a605a49fe4eb55"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/download-20.jfif",
+        "type": "file",
+        "md5": "6eaa139547e37e8af1058248d5175a14"
+    },
+    {
+        "path": "online-quran-recitation-a-complete-guide-to-mastering-the-book-of-allah-from-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-recitation-a-complete-guide-to-mastering-the-book-of-allah-from-home/index.html",
+        "type": "file",
+        "md5": "f781d939f8d37d35420d14348dfacd65"
+    },
+    {
+        "path": "online-quran-recitation-a-spiritual-path-in-the-digital-age",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-recitation-a-spiritual-path-in-the-digital-age/index.html",
+        "type": "file",
+        "md5": "c9fcf99b33a3d3336f9b6d027108eb20"
+    },
+    {
+        "path": "online-quran-recitation-your-gateway-to-accurate-and-spiritual-quran-reading-in-the-digital-era",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-recitation-your-gateway-to-accurate-and-spiritual-quran-reading-in-the-digital-era/index.html",
+        "type": "file",
+        "md5": "02a1bfeed715af3cc60b4ec3cdedebdd"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "1500be1c868e1bd083650bf59abd25c3"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "9fb97ccbd6b54484626d981fd2a11466"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "9d6d2d2e4aa9d11c85f470f9f3a031b8"
+    }
+]
